@@ -1,0 +1,350 @@
+/home/mcity/software/carla0915/CarlaUE4.sh -RenderOffScreen -nosound -carla-rpc-port=10000 -graphicsadapter=0 None
+load_world success , attempts=0
+traffic_manager init success, try_time=0
+
+[1m========= Preparing RouteScenario_24330 (repetition 0) =========[0m
+[1m> Loading the world[0m
+[1m> Setting up the agent[0m
+path to conf file: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt+RouteScenario_24330_rep0_Town10HD_HardBreakRoute_1_21_11_30_12_45_48
+Config path: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt
+Save path root: RouteScenario_24330_rep0_Town10HD_HardBreakRoute_1_21_11_30_12_45_48
+[91mUsing OpenGVLab/InternVL2-1B as the image encoder.[0m
+Using PEFT model
+trainable params: 17,596,416 || all params: 647,260,288 || trainable%: 2.7186
+
+[DEBUG] Checking ToMe on InternVL encoder...
+[DEBUG] InternVL encoder layers detected: 24
+Layer 0: InternVisionEncoderLayer
+Layer 1: InternVisionEncoderLayer
+Layer 2: InternVisionEncoderLayer
+Layer 3: InternVisionEncoderLayer
+Layer 4: InternVisionEncoderLayer
+Layer 5: InternVisionEncoderLayer
+Layer 6: InternVisionEncoderLayer
+Layer 7: InternVisionEncoderLayer
+Layer 8: InternVisionEncoderLayer
+Layer 9: InternVisionEncoderLayer
+Layer 10: InternVisionEncoderLayer
+Layer 11: InternVisionEncoderLayer
+Layer 12: InternVisionEncoderLayer
+Layer 13: InternVisionEncoderLayer
+Layer 14: InternVisionEncoderLayer
+Layer 15: InternVisionEncoderLayer
+Layer 16: InternVisionEncoderLayer
+Layer 17: InternVisionEncoderLayer
+Layer 18: InternVisionEncoderLayer
+Layer 19: InternVisionEncoderLayer
+Layer 20: InternVisionEncoderLayer
+Layer 21: InternVisionEncoderLayer
+Layer 22: InternVisionEncoderLayer
+Layer 23: InternVisionEncoderLayer
+Model loaded & ToMe applied!
+[1m> Running the route[0m
+=== [Agent] -- Wallclock = 2025-11-30 12:46:06.880 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
+=== [Agent] -- Wallclock = 2025-11-30 12:46:07.372 -- System time = 0.492 -- Game time = 0.100 -- Ratio = 0.203x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:08.792 -- System time = 1.913 -- Game time = 0.150 -- Ratio = 0.078x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:09.681 -- System time = 2.801 -- Game time = 0.200 -- Ratio = 0.071x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:10.557 -- System time = 3.677 -- Game time = 0.250 -- Ratio = 0.068x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:11.495 -- System time = 4.615 -- Game time = 0.300 -- Ratio = 0.065x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:12.361 -- System time = 5.481 -- Game time = 0.350 -- Ratio = 0.064x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:13.246 -- System time = 6.366 -- Game time = 0.400 -- Ratio = 0.063x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:14.124 -- System time = 7.244 -- Game time = 0.450 -- Ratio = 0.062x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:15.238 -- System time = 8.358 -- Game time = 0.500 -- Ratio = 0.060x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:16.116 -- System time = 9.236 -- Game time = 0.550 -- Ratio = 0.060x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:17.000 -- System time = 10.120 -- Game time = 0.600 -- Ratio = 0.059x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:17.875 -- System time = 10.995 -- Game time = 0.650 -- Ratio = 0.059x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:19.015 -- System time = 12.136 -- Game time = 0.700 -- Ratio = 0.058x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:19.985 -- System time = 13.105 -- Game time = 0.750 -- Ratio = 0.057x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:21.006 -- System time = 14.126 -- Game time = 0.800 -- Ratio = 0.057x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:21.909 -- System time = 15.029 -- Game time = 0.850 -- Ratio = 0.057x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:23.089 -- System time = 16.209 -- Game time = 0.900 -- Ratio = 0.056x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:24.058 -- System time = 17.178 -- Game time = 0.950 -- Ratio = 0.055x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:25.168 -- System time = 18.289 -- Game time = 1.000 -- Ratio = 0.055x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:26.041 -- System time = 19.161 -- Game time = 1.050 -- Ratio = 0.055x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:27.043 -- System time = 20.164 -- Game time = 1.100 -- Ratio = 0.055x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:28.204 -- System time = 21.324 -- Game time = 1.150 -- Ratio = 0.054x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:29.081 -- System time = 22.201 -- Game time = 1.200 -- Ratio = 0.054x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:30.204 -- System time = 23.325 -- Game time = 1.250 -- Ratio = 0.054x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:31.103 -- System time = 24.223 -- Game time = 1.300 -- Ratio = 0.054x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:32.228 -- System time = 25.348 -- Game time = 1.350 -- Ratio = 0.053x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:33.117 -- System time = 26.237 -- Game time = 1.400 -- Ratio = 0.053x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:34.274 -- System time = 27.395 -- Game time = 1.450 -- Ratio = 0.053x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:35.460 -- System time = 28.581 -- Game time = 1.500 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:36.356 -- System time = 29.476 -- Game time = 1.550 -- Ratio = 0.053x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:37.215 -- System time = 30.336 -- Game time = 1.600 -- Ratio = 0.053x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:38.322 -- System time = 31.442 -- Game time = 1.650 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:39.443 -- System time = 32.563 -- Game time = 1.700 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:40.567 -- System time = 33.687 -- Game time = 1.750 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:41.577 -- System time = 34.697 -- Game time = 1.800 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:42.598 -- System time = 35.718 -- Game time = 1.850 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:43.584 -- System time = 36.704 -- Game time = 1.900 -- Ratio = 0.052x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:44.801 -- System time = 37.921 -- Game time = 1.950 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:45.829 -- System time = 38.949 -- Game time = 2.000 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:46.852 -- System time = 39.972 -- Game time = 2.050 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:47.837 -- System time = 40.957 -- Game time = 2.100 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:48.896 -- System time = 42.016 -- Game time = 2.150 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:50.321 -- System time = 43.441 -- Game time = 2.200 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:51.398 -- System time = 44.518 -- Game time = 2.250 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:52.500 -- System time = 45.620 -- Game time = 2.300 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:53.465 -- System time = 46.585 -- Game time = 2.350 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:54.444 -- System time = 47.564 -- Game time = 2.400 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:55.461 -- System time = 48.582 -- Game time = 2.450 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:56.438 -- System time = 49.558 -- Game time = 2.500 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:57.385 -- System time = 50.505 -- Game time = 2.550 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:58.353 -- System time = 51.473 -- Game time = 2.600 -- Ratio = 0.051x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:46:59.581 -- System time = 52.701 -- Game time = 2.650 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+=== [Agent] -- Wallclock = 2025-11-30 12:47:00.769 -- System time = 53.889 -- Game time = 2.700 -- Ratio = 0.050x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+Image features shape:  torch.Size([512, 896])
+Obtained visual features. 1
+Concatenated visual features shape:  torch.Size([512, 896])
+[1m> Stopping the route[0m
+
+[1m========= Results of RouteScenario_24330 (repetition 0) ------ [91mFAILURE[0m [1m=========[0m
+
+╒═══════════════════════╤═════════════════════╕
+│ Start Time            │ 2025-11-30 12:46:06 │
+├───────────────────────┼─────────────────────┤
+│ End Time              │ 2025-11-30 12:47:03 │
+├───────────────────────┼─────────────────────┤
+│ System Time           │ 57.06s              │
+├───────────────────────┼─────────────────────┤
+│ Game Time             │ 2.7s                │
+├───────────────────────┼─────────────────────┤
+│ Ratio (Game / System) │ 0.047               │
+╘═══════════════════════╧═════════════════════╛
+
+╒═══════════════════════╤═════════╤══════════╕
+│ Criterion             │ Result  │ Value    │
+├───────────────────────┼─────────┼──────────┤
+│ RouteCompletionTest   │ [91mFAILURE[0m │ 12.03 %  │
+├───────────────────────┼─────────┼──────────┤
+│ OutsideRouteLanesTest │ [92mSUCCESS[0m │ 0 %      │
+├───────────────────────┼─────────┼──────────┤
+│ CollisionTest         │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ RunningRedLightTest   │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ RunningStopTest       │ [92mSUCCESS[0m │ 0 times  │
+├───────────────────────┼─────────┼──────────┤
+│ MinSpeedTest          │ [91mFAILURE[0m │ 133.72 % │
+├───────────────────────┼─────────┼──────────┤
+│ InRouteTest           │ [92mSUCCESS[0m │          │
+├───────────────────────┼─────────┼──────────┤
+│ AgentBlockedTest      │ [92mSUCCESS[0m │          │
+├───────────────────────┼─────────┼──────────┤
+│ Timeout               │ [92mSUCCESS[0m │          │
+╘═══════════════════════╧═════════╧══════════╛
+
+[1m> Registering the route statistics[0m
+False
+cost time=75.59507632255554
+[1m> Registering the global statistics[0m

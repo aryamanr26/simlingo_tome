@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/mcity/simlingo/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 570, in <module>
+    main()
+  File "/home/mcity/simlingo/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 559, in main
+    leaderboard_evaluator = LeaderboardEvaluator(arguments, statistics_manager)
+  File "/home/mcity/simlingo/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 117, in __init__
+    self.client, self.client_timeout, self.traffic_manager = self._setup_simulation(args)
+  File "/home/mcity/simlingo/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 213, in _setup_simulation
+    time.sleep(60)
+KeyboardInterrupt
