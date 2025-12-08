@@ -111,7 +111,12 @@ def run_all_jobs_single(configs):
     # Build job list
     for cfg in configs:
         route_path = cfg["route_path"]
-        routes = [x for x in os.listdir(route_path) if x.endswith(".xml")]
+        routes = sorted(
+            [x for x in os.listdir(route_path) if x.endswith(".xml")],
+            key=lambda s: int(s.split("_")[-1].replace(".xml", ""))
+        )
+
+        # routes = [x for x in os.listdir(route_path) if x.endswith(".xml")]
 
         for seed in cfg["seeds"]:
             seed = str(seed)
@@ -173,15 +178,15 @@ def run_all_jobs_single(configs):
 configs = [
     {
         "agent": "simlingo",
-        "checkpoint": "/home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt",
+        "checkpoint": "/home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt",
         "benchmark": "bench2drive",
-        "route_path": "/home/mcity/simlingo/leaderboard/data/bench2drive_split",
+        "route_path": "/home/mcity/simlingo_tome/leaderboard/data/bench2drive_split",
         "seeds": [1],
-        "tries": 2,
-        "out_root": "/home/mcity/simlingo/eval_results/Bench2Drive",
+        "tries": 1,
+        "out_root": "/home/mcity/simlingo_tome//eval_results/Bench2Drive",
         "carla_root": "/home/mcity/software/carla0915",
-        "repo_root": "/home/mcity/simlingo",
-        "agent_file": "/home/mcity/simlingo/team_code/agent_simlingo.py",
+        "repo_root": "/home/mcity/simlingo_tome",
+        "agent_file": "/home/mcity/simlingo_tome/team_code/agent_simlingo.py",
     }
 ]
 

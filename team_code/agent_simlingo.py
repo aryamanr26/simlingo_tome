@@ -34,6 +34,8 @@ from transformers import AutoConfig, AutoProcessor
 
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))  # go up to simlingo/
 from tome.patch.huggingface import apply_tome
+from tome.vis import make_visualization
+from torchvision import transforms
 
 import scenario_logger
 import team_code.transfuser_utils as t_u
@@ -61,7 +63,7 @@ def get_entry_point():
     return 'LingoAgent'
 
 
-DEBUG = False # saves images during evaluation
+DEBUG = True # saves images during evaluation
 HD_VIZ = False
 USE_UKF = True
 
@@ -176,15 +178,13 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
             ).to(self.device)
 
         vision_model = self.model.vision_model.image_encoder.model.vision_model
-        # apply_tome(vision_model, r = 8, trace_source=False, prop_attn=True)
+        encoder = vision_model.encoder
+        for i, layer in enumerate(encoder.layers):
+            print(f"Layer {i}: {layer.__class__.__name__}")
+            break
 
-
-        # vision_model.r = 8
-        # encoder = vision_model.encoder
-        # for i, layer in enumerate(encoder.layers):
-        #     print(f"Layer {i}: {layer.__class__.__name__}")
-
-        # print("\n[DEBUG] Checking ToMe patch applied to InternVL vision encoder...")
+        print("Checking ToMe patch applied to InternVL vision encoder...")
+        apply_tome(vision_model, r = 25, trace_source=True, prop_attn=True)
 
         # import pretrained.InternVL2_1B.modeling_intern_vit as intern
 
@@ -202,13 +202,13 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
         #     print("[DEBUG] Number of encoder layers detected:", self.model._tome_info.get("num_layers"))
         #     print("[DEBUG] r schedule:", self.model._tome_info.get("r"))
 
-        print("\n[DEBUG] Checking ToMe on InternVL encoder...")
-        encoder = vision_model.encoder
-        num_layers = len(encoder.layers)
-        print("[DEBUG] InternVL encoder layers detected:", num_layers)
+        # print("\n[DEBUG] Checking ToMe on InternVL encoder...")
+        # num_layers = len(vision_model.encoder.layers)
+        # print("[DEBUG] InternVL encoder layers detected:", num_layers)
 
-        for i, layer in enumerate(encoder.layers):
+        for i, layer in enumerate(vision_model.encoder.layers):
             print(f"Layer {i}: {layer.__class__.__name__}")
+            break
 
         print("Model loaded & ToMe applied!")
         torch.set_default_dtype(default_dtype)
@@ -724,10 +724,10 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
         # initialize DrivingInput with dict self.DrivingInput
         model_input = DrivingInput(**self.DrivingInput)
         pred_speed_wps, pred_route, language = self.model(model_input)
-        vision_model = self.model.vision_model.image_encoder.model.vision_model
-        # print("\n[ToMe DEBUG] num_layers:", vision_model._tome_info.get("num_layers"))
-        # print("[ToMe DEBUG] r schedule:", vision_model._tome_info.get("r"))
-        # print("[ToMe DEBUG] token sizes:", vision_model._tome_info.get("size").shape)
+        # vision_model = self.model.vision_model.image_encoder.model.vision_model
+        # print("\n[ToMe] num_layers:", vision_model._tome_info.get("num_layers"))
+        # print("[ToMe] r schedule:", vision_model._tome_info.get("r"))
+        # print("[ToMe] token sizes:", vision_model._tome_info.get("size").shape)
 
         # print("\n[ToMe DEBUG] num_layers:", self.model._tome_info.get("num_layers"))
         # print("[ToMe DEBUG] r schedule:", self.model._tome_info.get("r"))
@@ -757,6 +757,7 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
 
             W=self.camera_for_viz.shape[1]
             H=self.camera_for_viz.shape[0]
+            print("H & W:", H, W)
             camera_intrinsics = np.asarray(get_camera_intrinsics(W,H,110))
 
             # bgr to rgb
@@ -764,6 +765,7 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
 
             # draw the predicted waypoints
             image = Image.fromarray(self.camera_for_viz)
+            print("image size:", image.size)
             draw = ImageDraw.Draw(image)
 
             if self.target_points is not None:
@@ -781,6 +783,25 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
                 pred_speed_wps_img_coords = project_points(pred_speed_wps[0].detach().cpu().numpy(), camera_intrinsics, tvec=tvec, rvec=rvec)
                 for points_2d in pred_speed_wps_img_coords:
                         draw.ellipse((points_2d[0]-2, points_2d[1]-2, points_2d[0]+2, points_2d[1]+2), fill=(0, 255, 0, 255))
+
+
+            # make Token Merging visualization:
+            if self.step == 5:
+                transform_list = [
+                    transforms.Resize((512, 512)),
+                ]
+                transform_vis  = transforms.Compose(transform_list)
+                image_copy = transform_vis(image.copy())
+                vision_model = self.model.vision_model.image_encoder.model.vision_model
+                source = vision_model._tome_info.get("source")
+                tome_image = make_visualization(image_copy, source[1:,:, :], patch_size=16, class_token=True)
+
+                restore = transforms.Resize((512, 1024), interpolation=transforms.InterpolationMode.BICUBIC)
+                image_copy = restore(image_copy)
+                tome_image = restore(tome_image)
+                tome_image.save(f"{self.save_path_img}/{self.step}_tome.png")
+                image_copy.save(f"{self.save_path_img}/{self.step}_orig.png")
+            # finished token merging visualization
 
             if language is not None:
                 # write the language to the bottom of the image

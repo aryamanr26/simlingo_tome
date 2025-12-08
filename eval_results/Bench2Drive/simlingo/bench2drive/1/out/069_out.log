@@ -7,206 +7,131 @@ traffic_manager init success, try_time=0
 4.26.2-0+++UE4+Release-4.26 522 0
 Disabling core dumps.
 [1m> Setting up the agent[0m
-path to conf file: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt+RouteScenario_3380_rep0_Town13_YieldToEmergencyVehicle_1_21_11_24_04_45_07
-Config path: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt
-Save path root: RouteScenario_3380_rep0_Town13_YieldToEmergencyVehicle_1_21_11_24_04_45_07
+path to conf file: /home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt+RouteScenario_3380_rep0_Town13_YieldToEmergencyVehicle_1_21_12_06_04_27_28
+Config path: /home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt
+Save path root: RouteScenario_3380_rep0_Town13_YieldToEmergencyVehicle_1_21_12_06_04_27_28
 [91mUsing OpenGVLab/InternVL2-1B as the image encoder.[0m
 Using PEFT model
 trainable params: 17,596,416 || all params: 647,260,288 || trainable%: 2.7186
+ToMe Intern: [16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0]
+Layer 0: ToMeInternVisionEncoderLayer
+Layer 1: ToMeInternVisionEncoderLayer
+Layer 2: ToMeInternVisionEncoderLayer
+Layer 3: ToMeInternVisionEncoderLayer
+Layer 4: ToMeInternVisionEncoderLayer
+Layer 5: ToMeInternVisionEncoderLayer
+Layer 6: ToMeInternVisionEncoderLayer
+Layer 7: ToMeInternVisionEncoderLayer
+Layer 8: ToMeInternVisionEncoderLayer
+Layer 9: ToMeInternVisionEncoderLayer
+Layer 10: ToMeInternVisionEncoderLayer
+Layer 11: ToMeInternVisionEncoderLayer
+Layer 12: ToMeInternVisionEncoderLayer
+Layer 13: ToMeInternVisionEncoderLayer
+Layer 14: ToMeInternVisionEncoderLayer
+Layer 15: ToMeInternVisionEncoderLayer
+Layer 16: ToMeInternVisionEncoderLayer
+Layer 17: ToMeInternVisionEncoderLayer
+Layer 18: ToMeInternVisionEncoderLayer
+Layer 19: ToMeInternVisionEncoderLayer
+Layer 20: ToMeInternVisionEncoderLayer
+Layer 21: ToMeInternVisionEncoderLayer
+Layer 22: ToMeInternVisionEncoderLayer
+Layer 23: ToMeInternVisionEncoderLayer
+
+[DEBUG] Checking ToMe on InternVL encoder...
+[DEBUG] InternVL encoder layers detected: 24
+Model loaded & ToMe applied!
 [1m> Running the route[0m
-=== [Agent] -- Wallclock = 2025-11-24 04:46:03.246 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:03.768 -- System time = 0.522 -- Game time = 0.100 -- Ratio = 0.192x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:05.037 -- System time = 1.791 -- Game time = 0.150 -- Ratio = 0.084x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:06.240 -- System time = 2.994 -- Game time = 0.200 -- Ratio = 0.067x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:07.406 -- System time = 4.160 -- Game time = 0.250 -- Ratio = 0.060x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:08.600 -- System time = 5.354 -- Game time = 0.300 -- Ratio = 0.056x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:09.851 -- System time = 6.605 -- Game time = 0.350 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:10.872 -- System time = 7.626 -- Game time = 0.400 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:12.068 -- System time = 8.822 -- Game time = 0.450 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:13.301 -- System time = 10.055 -- Game time = 0.500 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:14.255 -- System time = 11.009 -- Game time = 0.550 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:15.486 -- System time = 12.240 -- Game time = 0.600 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:16.727 -- System time = 13.480 -- Game time = 0.650 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:17.724 -- System time = 14.478 -- Game time = 0.700 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:18.944 -- System time = 15.698 -- Game time = 0.750 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:19.914 -- System time = 16.667 -- Game time = 0.800 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:20.778 -- System time = 17.531 -- Game time = 0.850 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:21.725 -- System time = 18.479 -- Game time = 0.900 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:22.581 -- System time = 19.335 -- Game time = 0.950 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:23.389 -- System time = 20.142 -- Game time = 1.000 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:24.215 -- System time = 20.968 -- Game time = 1.050 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:25.081 -- System time = 21.835 -- Game time = 1.100 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:26.097 -- System time = 22.851 -- Game time = 1.150 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:27.013 -- System time = 23.767 -- Game time = 1.200 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:27.837 -- System time = 24.591 -- Game time = 1.250 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:29.092 -- System time = 25.845 -- Game time = 1.300 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:30.080 -- System time = 26.834 -- Game time = 1.350 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:31.206 -- System time = 27.959 -- Game time = 1.400 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:32.359 -- System time = 29.113 -- Game time = 1.450 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:33.293 -- System time = 30.047 -- Game time = 1.500 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:34.555 -- System time = 31.308 -- Game time = 1.550 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:35.511 -- System time = 32.264 -- Game time = 1.600 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:36.751 -- System time = 33.504 -- Game time = 1.650 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:37.760 -- System time = 34.514 -- Game time = 1.700 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:38.988 -- System time = 35.742 -- Game time = 1.750 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:40.162 -- System time = 36.916 -- Game time = 1.800 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:41.135 -- System time = 37.888 -- Game time = 1.850 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:42.419 -- System time = 39.173 -- Game time = 1.900 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:43.319 -- System time = 40.073 -- Game time = 1.950 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:44.522 -- System time = 41.275 -- Game time = 2.000 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:45.715 -- System time = 42.469 -- Game time = 2.050 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:46.558 -- System time = 43.312 -- Game time = 2.100 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:47.821 -- System time = 44.575 -- Game time = 2.150 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:49.083 -- System time = 45.836 -- Game time = 2.200 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:50.349 -- System time = 47.103 -- Game time = 2.250 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:51.583 -- System time = 48.337 -- Game time = 2.300 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:52.570 -- System time = 49.323 -- Game time = 2.350 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:53.578 -- System time = 50.331 -- Game time = 2.400 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:54.812 -- System time = 51.566 -- Game time = 2.450 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:55.893 -- System time = 52.647 -- Game time = 2.500 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:57.156 -- System time = 53.910 -- Game time = 2.550 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:58.153 -- System time = 54.906 -- Game time = 2.600 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:46:59.471 -- System time = 56.224 -- Game time = 2.650 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:00.314 -- System time = 57.068 -- Game time = 2.700 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:01.146 -- System time = 57.900 -- Game time = 2.750 -- Ratio = 0.047x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:01.995 -- System time = 58.749 -- Game time = 2.800 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:02.827 -- System time = 59.581 -- Game time = 2.850 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:03.642 -- System time = 60.395 -- Game time = 2.900 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:04.462 -- System time = 61.216 -- Game time = 2.950 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:05.286 -- System time = 62.039 -- Game time = 3.000 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:06.165 -- System time = 62.919 -- Game time = 3.050 -- Ratio = 0.048x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:07.019 -- System time = 63.773 -- Game time = 3.100 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:07.869 -- System time = 64.623 -- Game time = 3.150 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:08.674 -- System time = 65.428 -- Game time = 3.200 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:09.498 -- System time = 66.252 -- Game time = 3.250 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:10.319 -- System time = 67.073 -- Game time = 3.300 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:11.162 -- System time = 67.916 -- Game time = 3.350 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:12.024 -- System time = 68.778 -- Game time = 3.400 -- Ratio = 0.049x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:12.890 -- System time = 69.644 -- Game time = 3.450 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:13.726 -- System time = 70.480 -- Game time = 3.500 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:14.561 -- System time = 71.314 -- Game time = 3.550 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:15.439 -- System time = 72.192 -- Game time = 3.600 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:16.221 -- System time = 72.975 -- Game time = 3.650 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:16.985 -- System time = 73.738 -- Game time = 3.700 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:17.777 -- System time = 74.530 -- Game time = 3.750 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:18.583 -- System time = 75.337 -- Game time = 3.800 -- Ratio = 0.050x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:19.392 -- System time = 76.145 -- Game time = 3.850 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:20.221 -- System time = 76.975 -- Game time = 3.900 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:21.028 -- System time = 77.781 -- Game time = 3.950 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:21.831 -- System time = 78.585 -- Game time = 4.000 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:22.661 -- System time = 79.414 -- Game time = 4.050 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:23.567 -- System time = 80.321 -- Game time = 4.100 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:24.459 -- System time = 81.213 -- Game time = 4.150 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:25.375 -- System time = 82.128 -- Game time = 4.200 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:26.254 -- System time = 83.008 -- Game time = 4.250 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:27.122 -- System time = 83.876 -- Game time = 4.300 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:28.035 -- System time = 84.788 -- Game time = 4.350 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:28.895 -- System time = 85.648 -- Game time = 4.400 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:29.764 -- System time = 86.518 -- Game time = 4.450 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:30.661 -- System time = 87.415 -- Game time = 4.500 -- Ratio = 0.051x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:31.555 -- System time = 88.309 -- Game time = 4.550 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:32.471 -- System time = 89.225 -- Game time = 4.600 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:33.375 -- System time = 90.129 -- Game time = 4.650 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:34.310 -- System time = 91.063 -- Game time = 4.700 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:35.180 -- System time = 91.933 -- Game time = 4.750 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:36.045 -- System time = 92.799 -- Game time = 4.800 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:36.888 -- System time = 93.642 -- Game time = 4.850 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:37.823 -- System time = 94.577 -- Game time = 4.900 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:38.679 -- System time = 95.433 -- Game time = 4.950 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:39.561 -- System time = 96.315 -- Game time = 5.000 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:40.345 -- System time = 97.099 -- Game time = 5.050 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:41.132 -- System time = 97.886 -- Game time = 5.100 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:41.944 -- System time = 98.697 -- Game time = 5.150 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:42.781 -- System time = 99.535 -- Game time = 5.200 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:43.613 -- System time = 100.367 -- Game time = 5.250 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:44.465 -- System time = 101.219 -- Game time = 5.300 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:45.316 -- System time = 102.069 -- Game time = 5.350 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:46.224 -- System time = 102.978 -- Game time = 5.400 -- Ratio = 0.052x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:46.966 -- System time = 103.720 -- Game time = 5.450 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:47.720 -- System time = 104.473 -- Game time = 5.500 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:48.429 -- System time = 105.183 -- Game time = 5.550 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:49.159 -- System time = 105.912 -- Game time = 5.600 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:49.863 -- System time = 106.616 -- Game time = 5.650 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:50.598 -- System time = 107.352 -- Game time = 5.700 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:51.377 -- System time = 108.131 -- Game time = 5.750 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:52.274 -- System time = 109.028 -- Game time = 5.800 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:53.180 -- System time = 109.934 -- Game time = 5.850 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:54.056 -- System time = 110.810 -- Game time = 5.900 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:54.802 -- System time = 111.555 -- Game time = 5.950 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:55.545 -- System time = 112.299 -- Game time = 6.000 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:56.431 -- System time = 113.185 -- Game time = 6.050 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:57.368 -- System time = 114.121 -- Game time = 6.100 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:58.263 -- System time = 115.017 -- Game time = 6.150 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:47:59.164 -- System time = 115.917 -- Game time = 6.200 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:00.063 -- System time = 116.816 -- Game time = 6.250 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:00.813 -- System time = 117.566 -- Game time = 6.300 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:01.515 -- System time = 118.269 -- Game time = 6.350 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:02.415 -- System time = 119.168 -- Game time = 6.400 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:03.309 -- System time = 120.063 -- Game time = 6.450 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:04.221 -- System time = 120.975 -- Game time = 6.500 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:05.120 -- System time = 121.874 -- Game time = 6.550 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:06.176 -- System time = 122.930 -- Game time = 6.600 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:07.067 -- System time = 123.821 -- Game time = 6.650 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:07.800 -- System time = 124.554 -- Game time = 6.700 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:08.784 -- System time = 125.538 -- Game time = 6.750 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:09.497 -- System time = 126.250 -- Game time = 6.800 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:10.226 -- System time = 126.979 -- Game time = 6.850 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:11.238 -- System time = 127.992 -- Game time = 6.900 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:12.253 -- System time = 129.007 -- Game time = 6.950 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:13.274 -- System time = 130.028 -- Game time = 7.000 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:14.424 -- System time = 131.178 -- Game time = 7.050 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:15.143 -- System time = 131.897 -- Game time = 7.100 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:16.154 -- System time = 132.908 -- Game time = 7.150 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:17.180 -- System time = 133.934 -- Game time = 7.200 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:18.206 -- System time = 134.960 -- Game time = 7.250 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:19.368 -- System time = 136.122 -- Game time = 7.300 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:20.373 -- System time = 137.126 -- Game time = 7.350 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:21.532 -- System time = 138.285 -- Game time = 7.400 -- Ratio = 0.054x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:22.663 -- System time = 139.416 -- Game time = 7.450 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:23.686 -- System time = 140.439 -- Game time = 7.500 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:24.721 -- System time = 141.475 -- Game time = 7.550 -- Ratio = 0.053x
-=== [Agent] -- Wallclock = 2025-11-24 04:48:25.743 -- System time = 142.497 -- Game time = 7.600 -- Ratio = 0.053x
+=== [Agent] -- Wallclock = 2025-12-06 04:28:25.822 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
+=== [Agent] -- Wallclock = 2025-12-06 04:28:26.553 -- System time = 0.732 -- Game time = 0.100 -- Ratio = 0.137x
+Pixel values shape:  torch.Size([2, 3, 448, 448])
+vit embeddings torch.Size([2, 640, 1024])
+inside if condition
+vit embeddings torch.Size([2, 1024, 1024])
+vit embeddings torch.Size([2, 32, 32, 1024])
+vit embeddings torch.Size([2, 16, 16, 4096])
+vit embeddings torch.Size([2, 256, 4096])
+
+[91mStopping the route, the agent has crashed:
+
+Traceback (most recent call last):
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 188, in _tick_scenario
+    ego_action = self._agent_wrapper()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/autoagents/agent_wrapper.py", line 147, in __call__
+    return self._agent()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/autoagents/autonomous_agent.py", line 119, in __call__
+    control = self.run_step(input_data, timestamp)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/mcity/simlingo_tome/team_code/agent_simlingo.py", line 725, in run_step
+    pred_speed_wps, pred_route, language = self.model(model_input)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/mcity/simlingo_tome/simlingo_training/models/driving.py", line 120, in forward
+    adaptor_dict = self.vision_model.image_encoder.replace_placeholder_tokens(
+  File "/home/mcity/simlingo_tome/simlingo_training/models/encoder/internvl2_model.py", line 313, in replace_placeholder_tokens
+    image_features = self.extract_feature(pixel_values_tmp)
+  File "/home/mcity/simlingo_tome/simlingo_training/models/encoder/internvl2_model.py", line 119, in extract_feature
+    vit_embeds = self.model.vision_model.mlp1(vit_embeds)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'ToMeInternVisionModel' object has no attribute 'mlp1'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 418, in _load_and_run_scenario
+    self.manager.run_scenario()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 161, in run_scenario
+    self._tick_scenario()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 196, in _tick_scenario
+    raise AgentError(e)
+leaderboard.autoagents.agent_wrapper.AgentError: 'ToMeInternVisionModel' object has no attribute 'mlp1'
+[0m
 [1m> Stopping the route[0m
 
 [1m========= Results of RouteScenario_3380 (repetition 0) ------ [91mFAILURE[0m [1m=========[0m
 
 ╒═══════════════════════╤═════════════════════╕
-│ Start Time            │ 2025-11-24 04:46:03 │
+│ Start Time            │ 2025-12-06 04:28:25 │
 ├───────────────────────┼─────────────────────┤
-│ End Time              │ 2025-11-24 04:48:27 │
+│ End Time              │ 2025-12-06 04:28:28 │
 ├───────────────────────┼─────────────────────┤
-│ System Time           │ 144.15s             │
+│ System Time           │ 3.0s                │
 ├───────────────────────┼─────────────────────┤
-│ Game Time             │ 7.6s                │
+│ Game Time             │ 0.1s                │
 ├───────────────────────┼─────────────────────┤
-│ Ratio (Game / System) │ 0.053               │
+│ Ratio (Game / System) │ 0.033               │
 ╘═══════════════════════╧═════════════════════╛
 
-╒═════════════════════════════╤═════════╤══════════╕
-│ Criterion                   │ Result  │ Value    │
-├─────────────────────────────┼─────────┼──────────┤
-│ RouteCompletionTest         │ [92mSUCCESS[0m │ 100 %    │
-├─────────────────────────────┼─────────┼──────────┤
-│ OutsideRouteLanesTest       │ [92mSUCCESS[0m │ 0 %      │
-├─────────────────────────────┼─────────┼──────────┤
-│ CollisionTest               │ [92mSUCCESS[0m │ 0 times  │
-├─────────────────────────────┼─────────┼──────────┤
-│ RunningRedLightTest         │ [92mSUCCESS[0m │ 0 times  │
-├─────────────────────────────┼─────────┼──────────┤
-│ RunningStopTest             │ [92mSUCCESS[0m │ 0 times  │
-├─────────────────────────────┼─────────┼──────────┤
-│ MinSpeedTest                │ [91mFAILURE[0m │ 211.33 % │
-├─────────────────────────────┼─────────┼──────────┤
-│ InRouteTest                 │ [92mSUCCESS[0m │          │
-├─────────────────────────────┼─────────┼──────────┤
-│ AgentBlockedTest            │ [92mSUCCESS[0m │          │
-├─────────────────────────────┼─────────┼──────────┤
-│ YieldToEmergencyVehicleTest │ [91mFAILURE[0m │ 0 times  │
-├─────────────────────────────┼─────────┼──────────┤
-│ Timeout                     │ [92mSUCCESS[0m │          │
-╘═════════════════════════════╧═════════╧══════════╛
+╒═════════════════════════════╤═════════╤═════════╕
+│ Criterion                   │ Result  │ Value   │
+├─────────────────────────────┼─────────┼─────────┤
+│ RouteCompletionTest         │ [91mFAILURE[0m │ 0 %     │
+├─────────────────────────────┼─────────┼─────────┤
+│ OutsideRouteLanesTest       │ [92mSUCCESS[0m │ 0 %     │
+├─────────────────────────────┼─────────┼─────────┤
+│ CollisionTest               │ [92mSUCCESS[0m │ 0 times │
+├─────────────────────────────┼─────────┼─────────┤
+│ RunningRedLightTest         │ [92mSUCCESS[0m │ 0 times │
+├─────────────────────────────┼─────────┼─────────┤
+│ RunningStopTest             │ [92mSUCCESS[0m │ 0 times │
+├─────────────────────────────┼─────────┼─────────┤
+│ MinSpeedTest                │ [92mSUCCESS[0m │ 100 %   │
+├─────────────────────────────┼─────────┼─────────┤
+│ InRouteTest                 │ [92mSUCCESS[0m │         │
+├─────────────────────────────┼─────────┼─────────┤
+│ AgentBlockedTest            │ [92mSUCCESS[0m │         │
+├─────────────────────────────┼─────────┼─────────┤
+│ YieldToEmergencyVehicleTest │ [92mSUCCESS[0m │ 0 times │
+├─────────────────────────────┼─────────┼─────────┤
+│ Timeout                     │ [92mSUCCESS[0m │         │
+╘═════════════════════════════╧═════════╧═════════╛
 
 [1m> Registering the route statistics[0m
 False
-cost time=199.89500641822815
+cost time=60.933656215667725
 [1m> Registering the global statistics[0m

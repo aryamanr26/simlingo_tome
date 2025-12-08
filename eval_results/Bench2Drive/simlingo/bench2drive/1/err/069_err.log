@@ -1,3 +1,1 @@
 WARNING: Traffic sign 22181 overlaps a driving lane. Disabling collision... 
-/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/numpy/core/_methods.py:164: VisibleDeprecationWarning: Creating an ndarray from ragged nested sequences (which is a list-or-tuple of lists-or-tuples-or ndarrays with different lengths or shapes) is deprecated. If you meant to do this, you must specify 'dtype=object' when creating the ndarray.
-  arr = asanyarray(a)

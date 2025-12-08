@@ -3,3 +3,5 @@
   warnings.warn(msg, RuntimeWarning)
 /home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/numpy/core/_methods.py:164: VisibleDeprecationWarning: Creating an ndarray from ragged nested sequences (which is a list-or-tuple of lists-or-tuples-or ndarrays with different lengths or shapes) is deprecated. If you meant to do this, you must specify 'dtype=object' when creating the ndarray.
   arr = asanyarray(a)
+/home/mcity/simlingo_tome/tome/vis.py:74: RuntimeWarning: invalid value encountered in divide
+  color = (mask * img).sum(axis=(0, 1)) / mask.sum()

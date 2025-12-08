@@ -7,366 +7,131 @@ traffic_manager init success, try_time=0
 4.26.2-0+++UE4+Release-4.26 522 0
 Disabling core dumps.
 [1m> Setting up the agent[0m
-path to conf file: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt+RouteScenario_3800_rep0_Town13_MergerIntoSlowTraffic_1_25_11_29_01_14_41
-Config path: /home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt
-Save path root: RouteScenario_3800_rep0_Town13_MergerIntoSlowTraffic_1_25_11_29_01_14_41
+path to conf file: /home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt+RouteScenario_3800_rep0_Town13_MergerIntoSlowTraffic_1_25_12_06_04_25_21
+Config path: /home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt
+Save path root: RouteScenario_3800_rep0_Town13_MergerIntoSlowTraffic_1_25_12_06_04_25_21
 [91mUsing OpenGVLab/InternVL2-1B as the image encoder.[0m
 Using PEFT model
 trainable params: 17,596,416 || all params: 647,260,288 || trainable%: 2.7186
-Layer 0: InternVisionEncoderLayer
-Layer 1: InternVisionEncoderLayer
-Layer 2: InternVisionEncoderLayer
-Layer 3: InternVisionEncoderLayer
-Layer 4: InternVisionEncoderLayer
-Layer 5: InternVisionEncoderLayer
-Layer 6: InternVisionEncoderLayer
-Layer 7: InternVisionEncoderLayer
-Layer 8: InternVisionEncoderLayer
-Layer 9: InternVisionEncoderLayer
-Layer 10: InternVisionEncoderLayer
-Layer 11: InternVisionEncoderLayer
-Layer 12: InternVisionEncoderLayer
-Layer 13: InternVisionEncoderLayer
-Layer 14: InternVisionEncoderLayer
-Layer 15: InternVisionEncoderLayer
-Layer 16: InternVisionEncoderLayer
-Layer 17: InternVisionEncoderLayer
-Layer 18: InternVisionEncoderLayer
-Layer 19: InternVisionEncoderLayer
-Layer 20: InternVisionEncoderLayer
-Layer 21: InternVisionEncoderLayer
-Layer 22: InternVisionEncoderLayer
-Layer 23: InternVisionEncoderLayer
+ToMe Intern: [16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0, 16, 0, 0]
+Layer 0: ToMeInternVisionEncoderLayer
+Layer 1: ToMeInternVisionEncoderLayer
+Layer 2: ToMeInternVisionEncoderLayer
+Layer 3: ToMeInternVisionEncoderLayer
+Layer 4: ToMeInternVisionEncoderLayer
+Layer 5: ToMeInternVisionEncoderLayer
+Layer 6: ToMeInternVisionEncoderLayer
+Layer 7: ToMeInternVisionEncoderLayer
+Layer 8: ToMeInternVisionEncoderLayer
+Layer 9: ToMeInternVisionEncoderLayer
+Layer 10: ToMeInternVisionEncoderLayer
+Layer 11: ToMeInternVisionEncoderLayer
+Layer 12: ToMeInternVisionEncoderLayer
+Layer 13: ToMeInternVisionEncoderLayer
+Layer 14: ToMeInternVisionEncoderLayer
+Layer 15: ToMeInternVisionEncoderLayer
+Layer 16: ToMeInternVisionEncoderLayer
+Layer 17: ToMeInternVisionEncoderLayer
+Layer 18: ToMeInternVisionEncoderLayer
+Layer 19: ToMeInternVisionEncoderLayer
+Layer 20: ToMeInternVisionEncoderLayer
+Layer 21: ToMeInternVisionEncoderLayer
+Layer 22: ToMeInternVisionEncoderLayer
+Layer 23: ToMeInternVisionEncoderLayer
 
 [DEBUG] Checking ToMe on InternVL encoder...
 [DEBUG] InternVL encoder layers detected: 24
-Layer 0: InternVisionEncoderLayer
-Layer 1: InternVisionEncoderLayer
-Layer 2: InternVisionEncoderLayer
-Layer 3: InternVisionEncoderLayer
-Layer 4: InternVisionEncoderLayer
-Layer 5: InternVisionEncoderLayer
-Layer 6: InternVisionEncoderLayer
-Layer 7: InternVisionEncoderLayer
-Layer 8: InternVisionEncoderLayer
-Layer 9: InternVisionEncoderLayer
-Layer 10: InternVisionEncoderLayer
-Layer 11: InternVisionEncoderLayer
-Layer 12: InternVisionEncoderLayer
-Layer 13: InternVisionEncoderLayer
-Layer 14: InternVisionEncoderLayer
-Layer 15: InternVisionEncoderLayer
-Layer 16: InternVisionEncoderLayer
-Layer 17: InternVisionEncoderLayer
-Layer 18: InternVisionEncoderLayer
-Layer 19: InternVisionEncoderLayer
-Layer 20: InternVisionEncoderLayer
-Layer 21: InternVisionEncoderLayer
-Layer 22: InternVisionEncoderLayer
-Layer 23: InternVisionEncoderLayer
 Model loaded & ToMe applied!
 [1m> Running the route[0m
-=== [Agent] -- Wallclock = 2025-11-29 01:15:41.815 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
-=== [Agent] -- Wallclock = 2025-11-29 01:15:42.453 -- System time = 0.638 -- Game time = 0.100 -- Ratio = 0.157x
+=== [Agent] -- Wallclock = 2025-12-06 04:26:21.112 -- System time = 0.000 -- Game time = 0.050 -- Ratio = 0.000x
+=== [Agent] -- Wallclock = 2025-12-06 04:26:21.910 -- System time = 0.798 -- Game time = 0.100 -- Ratio = 0.125x
 Pixel values shape:  torch.Size([2, 3, 448, 448])
+vit embeddings torch.Size([2, 640, 1024])
+inside if condition
+vit embeddings torch.Size([2, 1024, 1024])
+vit embeddings torch.Size([2, 32, 32, 1024])
+vit embeddings torch.Size([2, 16, 16, 4096])
+vit embeddings torch.Size([2, 256, 4096])
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:15:44.268 -- System time = 2.453 -- Game time = 0.150 -- Ratio = 0.061x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+[91mStopping the route, the agent has crashed:
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:15:45.808 -- System time = 3.993 -- Game time = 0.200 -- Ratio = 0.050x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+Traceback (most recent call last):
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 188, in _tick_scenario
+    ego_action = self._agent_wrapper()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/autoagents/agent_wrapper.py", line 147, in __call__
+    return self._agent()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/autoagents/autonomous_agent.py", line 119, in __call__
+    control = self.run_step(input_data, timestamp)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/mcity/simlingo_tome/team_code/agent_simlingo.py", line 725, in run_step
+    pred_speed_wps, pred_route, language = self.model(model_input)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/mcity/simlingo_tome/simlingo_training/models/driving.py", line 120, in forward
+    adaptor_dict = self.vision_model.image_encoder.replace_placeholder_tokens(
+  File "/home/mcity/simlingo_tome/simlingo_training/models/encoder/internvl2_model.py", line 313, in replace_placeholder_tokens
+    image_features = self.extract_feature(pixel_values_tmp)
+  File "/home/mcity/simlingo_tome/simlingo_training/models/encoder/internvl2_model.py", line 119, in extract_feature
+    vit_embeds = self.model.vision_model.mlp1(vit_embeds)
+  File "/home/mcity/miniconda3/envs/simlingo/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'ToMeInternVisionModel' object has no attribute 'mlp1'
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:15:56.980 -- System time = 15.165 -- Game time = 0.250 -- Ratio = 0.016x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+During handling of the above exception, another exception occurred:
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:15:58.288 -- System time = 16.473 -- Game time = 0.300 -- Ratio = 0.018x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+Traceback (most recent call last):
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py", line 418, in _load_and_run_scenario
+    self.manager.run_scenario()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 161, in run_scenario
+    self._tick_scenario()
+  File "/home/mcity/simlingo_tome/Bench2Drive/leaderboard/leaderboard/scenarios/scenario_manager.py", line 196, in _tick_scenario
+    raise AgentError(e)
+leaderboard.autoagents.agent_wrapper.AgentError: 'ToMeInternVisionModel' object has no attribute 'mlp1'
+[0m
+[1m> Stopping the route[0m
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:15:59.884 -- System time = 18.068 -- Game time = 0.350 -- Ratio = 0.019x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+[1m========= Results of RouteScenario_3800 (repetition 0) ------ [91mFAILURE[0m [1m=========[0m
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:01.126 -- System time = 19.311 -- Game time = 0.400 -- Ratio = 0.021x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+╒═══════════════════════╤═════════════════════╕
+│ Start Time            │ 2025-12-06 04:26:21 │
+├───────────────────────┼─────────────────────┤
+│ End Time              │ 2025-12-06 04:26:23 │
+├───────────────────────┼─────────────────────┤
+│ System Time           │ 2.0s                │
+├───────────────────────┼─────────────────────┤
+│ Game Time             │ 0.1s                │
+├───────────────────────┼─────────────────────┤
+│ Ratio (Game / System) │ 0.05                │
+╘═══════════════════════╧═════════════════════╛
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:03.064 -- System time = 21.249 -- Game time = 0.450 -- Ratio = 0.021x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+╒═══════════════════════╤═════════╤═════════╕
+│ Criterion             │ Result  │ Value   │
+├───────────────────────┼─────────┼─────────┤
+│ RouteCompletionTest   │ [91mFAILURE[0m │ 0 %     │
+├───────────────────────┼─────────┼─────────┤
+│ OutsideRouteLanesTest │ [92mSUCCESS[0m │ 0 %     │
+├───────────────────────┼─────────┼─────────┤
+│ CollisionTest         │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningRedLightTest   │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ RunningStopTest       │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ MinSpeedTest          │ [92mSUCCESS[0m │ 100 %   │
+├───────────────────────┼─────────┼─────────┤
+│ InRouteTest           │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ AgentBlockedTest      │ [92mSUCCESS[0m │         │
+├───────────────────────┼─────────┼─────────┤
+│ ScenarioTimeoutTest   │ [92mSUCCESS[0m │ 0 times │
+├───────────────────────┼─────────┼─────────┤
+│ Timeout               │ [92mSUCCESS[0m │         │
+╘═══════════════════════╧═════════╧═════════╛
 
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:04.733 -- System time = 22.918 -- Game time = 0.500 -- Ratio = 0.022x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:06.534 -- System time = 24.718 -- Game time = 0.550 -- Ratio = 0.022x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:07.900 -- System time = 26.085 -- Game time = 0.600 -- Ratio = 0.023x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:09.248 -- System time = 27.433 -- Game time = 0.650 -- Ratio = 0.024x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:10.618 -- System time = 28.803 -- Game time = 0.700 -- Ratio = 0.024x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:11.922 -- System time = 30.106 -- Game time = 0.750 -- Ratio = 0.025x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:13.301 -- System time = 31.485 -- Game time = 0.800 -- Ratio = 0.025x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:15.005 -- System time = 33.190 -- Game time = 0.850 -- Ratio = 0.026x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:16.757 -- System time = 34.941 -- Game time = 0.900 -- Ratio = 0.026x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:18.211 -- System time = 36.396 -- Game time = 0.950 -- Ratio = 0.026x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:19.586 -- System time = 37.770 -- Game time = 1.000 -- Ratio = 0.026x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:21.359 -- System time = 39.544 -- Game time = 1.050 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:23.100 -- System time = 41.284 -- Game time = 1.100 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:24.785 -- System time = 42.970 -- Game time = 1.150 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:26.556 -- System time = 44.740 -- Game time = 1.200 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:28.347 -- System time = 46.532 -- Game time = 1.250 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:30.002 -- System time = 48.186 -- Game time = 1.300 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:31.618 -- System time = 49.803 -- Game time = 1.350 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:33.305 -- System time = 51.489 -- Game time = 1.400 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:34.976 -- System time = 53.160 -- Game time = 1.450 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:36.643 -- System time = 54.828 -- Game time = 1.500 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:38.199 -- System time = 56.384 -- Game time = 1.550 -- Ratio = 0.027x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:39.698 -- System time = 57.882 -- Game time = 1.600 -- Ratio = 0.028x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-WARNING: Cannot spawn actor vehicle.* at position Location(x=-2440.622803, y=5906.382812, z=155.894455)
-=== [Agent] -- Wallclock = 2025-11-29 01:16:41.286 -- System time = 59.470 -- Game time = 1.650 -- Ratio = 0.028x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:42.934 -- System time = 61.119 -- Game time = 1.700 -- Ratio = 0.028x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:44.105 -- System time = 62.290 -- Game time = 1.750 -- Ratio = 0.028x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:45.289 -- System time = 63.474 -- Game time = 1.800 -- Ratio = 0.028x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:46.342 -- System time = 64.527 -- Game time = 1.850 -- Ratio = 0.029x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:47.454 -- System time = 65.638 -- Game time = 1.900 -- Ratio = 0.029x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:48.577 -- System time = 66.762 -- Game time = 1.950 -- Ratio = 0.029x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:49.644 -- System time = 67.828 -- Game time = 2.000 -- Ratio = 0.029x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:50.679 -- System time = 68.864 -- Game time = 2.050 -- Ratio = 0.030x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:51.750 -- System time = 69.935 -- Game time = 2.100 -- Ratio = 0.030x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:52.844 -- System time = 71.029 -- Game time = 2.150 -- Ratio = 0.030x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:53.911 -- System time = 72.096 -- Game time = 2.200 -- Ratio = 0.031x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:55.029 -- System time = 73.213 -- Game time = 2.250 -- Ratio = 0.031x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:55.884 -- System time = 74.068 -- Game time = 2.300 -- Ratio = 0.031x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:56.934 -- System time = 75.119 -- Game time = 2.350 -- Ratio = 0.031x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:58.052 -- System time = 76.237 -- Game time = 2.400 -- Ratio = 0.031x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:16:59.113 -- System time = 77.297 -- Game time = 2.450 -- Ratio = 0.032x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:17:00.471 -- System time = 78.655 -- Game time = 2.500 -- Ratio = 0.032x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:17:01.584 -- System time = 79.768 -- Game time = 2.550 -- Ratio = 0.032x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
-
-[ToMe DEBUG] num_layers: 0
-[ToMe DEBUG] r schedule: []
-[ToMe DEBUG] token sizes: None
-=== [Agent] -- Wallclock = 2025-11-29 01:17:03.118 -- System time = 81.303 -- Game time = 2.600 -- Ratio = 0.032x
-Pixel values shape:  torch.Size([2, 3, 448, 448])
+[1m> Registering the route statistics[0m
+False
+cost time=62.22599482536316
+[1m> Registering the global statistics[0m
