@@ -1,0 +1,9 @@
+sh: xdg-user-dir: command not found
+Traceback (most recent call last):
+  File "/scratch/mcity_project_root/mcity_project/aryamanr/mcity-digital-twin/CARLA/scripts/load_mcity_digital_twin.py", line 37, in <module>
+    world = client.load_world("McityMap_Main")
+RuntimeError: time-out of 120000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000
+Traceback (most recent call last):
+  File "leaderboard/leaderboard/leaderboard_evaluator_local.py", line 29, in <module>
+    from leaderboard.scenarios.scenario_manager_local import ScenarioManager
+ModuleNotFoundError: No module named 'leaderboard.scenarios.scenario_manager_local'

@@ -1,1 +1,0 @@
-/home/mcity/software/carla0915/CarlaUE4.sh -RenderOffScreen -nosound -carla-rpc-port=10050 -graphicsadapter=0 None

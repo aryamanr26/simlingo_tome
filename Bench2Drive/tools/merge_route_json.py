@@ -42,14 +42,23 @@ def merge_route_json(folder_path):
         "eval num": len(driving_score),
     }
 
-    with open(os.path.join(folder_path, 'merged.json'), 'w') as file:
+    out_path = os.path.join(folder_path, 'merged.json')
+    with open(out_path, 'w') as file:
         json.dump(merged_data, file, indent=4)
+
+    print(f"Driving score: {merged_data['driving score']:.4f}")
+    print(f"Success rate: {merged_data['success rate']:.4f} ({success_num}/{len(driving_score)})")
+    print(f"Eval num: {merged_data['eval num']}")
 
 if __name__ == '__main__':
     import glob
-    parser = argparse.ArgumentParser()
-    parser.add_argument('-f', '--folder', help='old foo help', default='eval_results/Bench2Drive/reproCVPTsimlingo_2025_05_02_04_08_01_simlingo_withaugmentation_seed2/bench2drive/1/res')
+    parser = argparse.ArgumentParser(description='Merge route result JSON files into merged.json and compute driving score.')
+    parser.add_argument('-f', '--folder', help='Folder containing *_res.json files (e.g. eval_results/Bench2Drive/simlingo/bench2drive/1/res)', default='eval_results/Bench2Drive/simlingo/bench2drive/1/res')
     args = parser.parse_args()
-    
-    if os.path.isdir(args.folder):
-        merge_route_json(args.folder)
+
+    if not os.path.isdir(args.folder):
+        print(f"Error: folder does not exist: {os.path.abspath(args.folder)}")
+        print("Usage: python merge_route_json.py -f <path/to/res_folder>")
+        exit(1)
+    merge_route_json(args.folder)
+    print(f"Wrote {os.path.join(args.folder, 'merged.json')}")

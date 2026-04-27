@@ -1,0 +1,144 @@
+{
+  "carla_map": "McityMap/McityMap_Main",
+  "xml_town_attribute": "McityMap_Main",
+  "seed": 42,
+  "requested_num_routes": 20,
+  "generated_num_routes": 20,
+  "attempts_used": 117,
+  "train_count": 18,
+  "val_count": 2,
+  "length_m": {
+    "min": 85.3,
+    "max": 218.94,
+    "mean": 167.84
+  },
+  "rejects": {
+    "endpoint_too_close": 7,
+    "trace_failed": 1,
+    "length_out_of_bounds": 89
+  },
+  "train_routes": [
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0001.xml",
+      "route_id": 1,
+      "length_m": 182.29,
+      "num_waypoints": 89
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0002.xml",
+      "route_id": 2,
+      "length_m": 170.31,
+      "num_waypoints": 85
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0003.xml",
+      "route_id": 3,
+      "length_m": 85.3,
+      "num_waypoints": 44
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0004.xml",
+      "route_id": 4,
+      "length_m": 191.01,
+      "num_waypoints": 95
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0005.xml",
+      "route_id": 5,
+      "length_m": 189.11,
+      "num_waypoints": 93
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0006.xml",
+      "route_id": 6,
+      "length_m": 169.75,
+      "num_waypoints": 84
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0007.xml",
+      "route_id": 7,
+      "length_m": 173.02,
+      "num_waypoints": 88
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0008.xml",
+      "route_id": 8,
+      "length_m": 210.3,
+      "num_waypoints": 99
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0009.xml",
+      "route_id": 9,
+      "length_m": 218.94,
+      "num_waypoints": 104
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0010.xml",
+      "route_id": 10,
+      "length_m": 205.7,
+      "num_waypoints": 99
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0011.xml",
+      "route_id": 11,
+      "length_m": 140.42,
+      "num_waypoints": 69
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0012.xml",
+      "route_id": 12,
+      "length_m": 175.59,
+      "num_waypoints": 86
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0013.xml",
+      "route_id": 13,
+      "length_m": 85.62,
+      "num_waypoints": 40
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0014.xml",
+      "route_id": 14,
+      "length_m": 111.97,
+      "num_waypoints": 59
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0015.xml",
+      "route_id": 15,
+      "length_m": 155.38,
+      "num_waypoints": 74
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0016.xml",
+      "route_id": 16,
+      "length_m": 163.78,
+      "num_waypoints": 77
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0017.xml",
+      "route_id": 17,
+      "length_m": 202.79,
+      "num_waypoints": 93
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_training/mcity_route_0018.xml",
+      "route_id": 18,
+      "length_m": 167.85,
+      "num_waypoints": 79
+    }
+  ],
+  "val_routes": [
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_validation/mcity_route_10001.xml",
+      "route_id": 10001,
+      "length_m": 174.73,
+      "num_waypoints": 86
+    },
+    {
+      "file": "data/simlingo/mcity/McityMap/routes_validation/mcity_route_10002.xml",
+      "route_id": 10002,
+      "length_m": 182.87,
+      "num_waypoints": 88
+    }
+  ]
+}

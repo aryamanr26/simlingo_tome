@@ -1,0 +1,54 @@
+SLURMD_NODENAME: lh1400
+SLURM_JOB_ID: 27109167
+SLURM_JOB_NODELIST: lh1400
+JobId=27109167 JobName=collect_mcity_001
+   UserId=aryamanr(114406389) GroupId=aryamanr(114406389) MCS_label=N/A
+   Priority=14770 Nice=0 Account=mcity_project QOS=normal WCKey=*
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:03 TimeLimit=04:00:00 TimeMin=N/A
+   SubmitTime=2026-04-17T14:31:19 EligibleTime=2026-04-17T14:31:19
+   AccrueTime=2026-04-17T14:31:20
+   StartTime=2026-04-17T14:31:20 EndTime=2026-04-17T18:31:20 Deadline=N/A
+   PreemptEligibleTime=2026-04-17T14:31:20 PreemptTime=None
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-04-17T14:31:20 Scheduler=Main
+   Partition=mcity_project-l40s AllocNode:Sid=lh1400:4143561
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=lh1400
+   BatchHost=lh1400
+   NumNodes=1 NumCPUs=8 NumTasks=1 CPUs/Task=8 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=8,mem=40G,node=1,billing=8,gres/gpu=1
+   AllocTRES=cpu=8,mem=40G,node=1,billing=8,gres/gpu=1
+   Socks/Node=* NtasksPerN:B:S:C=1:0:*:* CoreSpec=*
+   MinCPUsNode=8 MinMemoryNode=40G MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/home/aryamanr/simlingo_tome/database/simlingo_mcity_pilot_2026_04_17/slurm/default/run_files/job_files/mcity_001_Rep0.sh
+   SubmitLine=sbatch /home/aryamanr/simlingo_tome/database/simlingo_mcity_pilot_2026_04_17/slurm/default/run_files/job_files/mcity_001_Rep0.sh
+   WorkDir=/home/aryamanr/simlingo_tome
+   StdErr=/home/aryamanr/simlingo_tome/database/simlingo_mcity_pilot_2026_04_17/slurm/default/run_files/logs/qsub_errmcity_001.log
+   StdIn=/dev/null
+   StdOut=/home/aryamanr/simlingo_tome/database/simlingo_mcity_pilot_2026_04_17/slurm/default/run_files/logs/qsub_outmcity_001.log
+   TresPerNode=gres/gpu:1
+   TresPerTask=cpu=8
+
+Job started: 17/04/2026 14:31:23
+Current branch:
+* main
+Current commit:
+commit 4449c59ed485ef5aac2d71115a0148eb4d136979
+Author: aryamanr26 <aryamanr@umich.edu>
+Date:   Sun Dec 7 19:50:49 2025 -0500
+
+    submodule linked
+Current hash:
+4449c59ed485ef5aac2d71115a0148eb4d136979
+start python
+/home/aryamanr/simlingo_tome
+Start python
+FREE_STREAMING_PORT: 10250
+FREE_WORLD_PORT: 20237
+TM_PORT: 30056
+4.26.2-0+++UE4+Release-4.26 522 0
+Disabling core dumps.
+Running post-CARLA command to load custom map

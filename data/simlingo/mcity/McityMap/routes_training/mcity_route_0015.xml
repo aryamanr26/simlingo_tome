@@ -1,0 +1,85 @@
+<routes>
+   <route id="15" town="McityMap_Main">
+      <waypoints>
+         <position x="113.5" y="-109.6" z="275.1" />
+         <position x="113.6" y="-111.6" z="275.2" />
+         <position x="113.6" y="-113.6" z="275.3" />
+         <position x="113.7" y="-115.6" z="275.5" />
+         <position x="113.7" y="-117.6" z="275.6" />
+         <position x="113.7" y="-119.6" z="275.7" />
+         <position x="113.8" y="-121.6" z="275.9" />
+         <position x="113.9" y="-125.3" z="276.1" />
+         <position x="114.0" y="-127.9" z="276.3" />
+         <position x="114.2" y="-129.3" z="276.4" />
+         <position x="115.0" y="-130.5" z="276.6" />
+         <position x="116.1" y="-131.4" z="276.8" />
+         <position x="118.2" y="-131.9" z="276.8" />
+         <position x="120.2" y="-131.8" z="276.8" />
+         <position x="122.2" y="-131.8" z="276.8" />
+         <position x="124.2" y="-131.8" z="276.8" />
+         <position x="126.5" y="-131.7" z="276.8" />
+         <position x="128.5" y="-131.7" z="276.8" />
+         <position x="130.5" y="-131.6" z="276.8" />
+         <position x="132.2" y="-131.6" z="276.8" />
+         <position x="133.4" y="-130.4" z="276.7" />
+         <position x="133.6" y="-128.2" z="276.5" />
+         <position x="133.7" y="-126.3" z="276.5" />
+         <position x="133.5" y="-124.5" z="276.4" />
+         <position x="133.2" y="-122.5" z="276.3" />
+         <position x="132.9" y="-120.7" z="276.2" />
+         <position x="132.5" y="-118.9" z="276.1" />
+         <position x="131.8" y="-117.2" z="276.0" />
+         <position x="131.0" y="-115.5" z="275.9" />
+         <position x="130.1" y="-114.1" z="275.8" />
+         <position x="128.9" y="-112.7" z="275.7" />
+         <position x="127.5" y="-111.4" z="275.6" />
+         <position x="126.1" y="-110.1" z="275.5" />
+         <position x="124.6" y="-108.8" z="275.4" />
+         <position x="123.0" y="-107.6" z="275.3" />
+         <position x="121.1" y="-106.0" z="275.2" />
+         <position x="118.3" y="-103.9" z="275.0" />
+         <position x="116.5" y="-102.9" z="274.9" />
+         <position x="114.8" y="-101.7" z="274.8" />
+         <position x="113.0" y="-100.4" z="274.7" />
+         <position x="111.4" y="-99.0" z="274.6" />
+         <position x="109.9" y="-97.5" z="274.4" />
+         <position x="108.5" y="-95.8" z="274.2" />
+         <position x="107.3" y="-94.6" z="274.0" />
+         <position x="106.0" y="-93.5" z="273.9" />
+         <position x="104.6" y="-92.7" z="273.8" />
+         <position x="103.0" y="-92.0" z="273.9" />
+         <position x="100.0" y="-91.0" z="273.9" />
+         <position x="97.5" y="-89.8" z="273.9" />
+         <position x="95.7" y="-88.9" z="273.8" />
+         <position x="93.8" y="-88.1" z="273.7" />
+         <position x="91.4" y="-87.0" z="273.7" />
+         <position x="89.6" y="-86.2" z="273.6" />
+         <position x="87.8" y="-85.3" z="273.5" />
+         <position x="84.7" y="-83.8" z="273.4" />
+         <position x="82.9" y="-82.9" z="273.4" />
+         <position x="81.1" y="-82.0" z="273.3" />
+         <position x="79.4" y="-81.1" z="273.2" />
+         <position x="77.6" y="-80.2" z="273.2" />
+         <position x="75.8" y="-79.3" z="273.1" />
+         <position x="74.1" y="-78.5" z="273.0" />
+         <position x="72.3" y="-77.7" z="273.0" />
+         <position x="70.5" y="-76.9" z="272.9" />
+         <position x="68.1" y="-76.0" z="272.8" />
+         <position x="66.1" y="-75.2" z="272.7" />
+         <position x="64.0" y="-74.2" z="272.6" />
+         <position x="62.2" y="-73.4" z="272.5" />
+         <position x="60.4" y="-72.4" z="272.4" />
+         <position x="58.7" y="-71.5" z="272.4" />
+         <position x="56.9" y="-70.5" z="272.5" />
+         <position x="55.0" y="-69.3" z="272.6" />
+         <position x="53.1" y="-67.6" z="272.6" />
+         <position x="51.8" y="-65.4" z="272.6" />
+         <position x="51.1" y="-61.1" z="272.6" />
+         </waypoints>
+      <scenarios />
+      <weathers>
+         <weather route_percentage="0" cloudiness="50.0" fog_density="0.0" precipitation="0.0" precipitation_deposits="0.0" sun_altitude_angle="70.0" sun_azimuth_angle="0.0" wetness="0.0" wind_intensity="0.0" />
+         <weather route_percentage="100" cloudiness="50.0" fog_density="0.0" precipitation="0.0" precipitation_deposits="0.0" sun_altitude_angle="70.0" sun_azimuth_angle="0.0" wetness="0.0" wind_intensity="0.0" />
+         </weathers>
+      </route>
+   </routes>

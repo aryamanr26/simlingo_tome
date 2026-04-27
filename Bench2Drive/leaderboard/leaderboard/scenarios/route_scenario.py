@@ -490,5 +490,13 @@ class RouteScenario(BasicScenario):
         """
         Remove all actors upon deletion
         """
-        self.client.apply_batch([carla.command.DestroyActor(x) for x in self._parked_ids])
-        self.remove_all_actors()
+        # __del__ can run on partially initialized objects if __init__ fails early.
+        parked_ids = getattr(self, "_parked_ids", [])
+        client = getattr(self, "client", None)
+        if client is not None and parked_ids:
+            client.apply_batch([carla.command.DestroyActor(x) for x in parked_ids])
+        try:
+            self.remove_all_actors()
+        except Exception:
+            # Best-effort cleanup in destructor.
+            pass

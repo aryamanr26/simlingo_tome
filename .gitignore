@@ -1,2 +1,7 @@
 pretrained
 simlingo_checkpoints
+eval_results/
+
+__pycache__/
+*.py[cod]
+*$py.class

@@ -1,3 +1,4 @@
+import argparse
 import os
 import subprocess
 import time
@@ -10,7 +11,7 @@ from tqdm import tqdm
 # ============================================================
 # RUN ONE JOB LOCALLY
 # ============================================================
-def run_one_job(job, port, tm_port):
+def run_one_job(job, port, tm_port, gpu_id):
     cfg = job["cfg"]
     route = job["route"]
     route_id = job["route_id"]
@@ -38,10 +39,14 @@ def run_one_job(job, port, tm_port):
         f"--agent-config={cfg['checkpoint']}",
         f"--traffic-manager-seed={seed}",
         f"--port={port}",
-        f"--traffic-manager-port={tm_port}"
+        f"--traffic-manager-port={tm_port}",
+        f"--gpu-rank={gpu_id}",
     ]
 
     env = os.environ.copy()
+    # Preserve GPU assignment if set by worker initializer
+    if "CUDA_VISIBLE_DEVICES" in os.environ:
+        env["CUDA_VISIBLE_DEVICES"] = os.environ["CUDA_VISIBLE_DEVICES"]
     env["CARLA_ROOT"] = cfg["carla_root"]
     env["PYTHONPATH"] = (
         env.get("PYTHONPATH", "") +
@@ -56,7 +61,7 @@ def run_one_job(job, port, tm_port):
     env["SAVE_PATH"] = viz_path
 
     print(
-        f"[run_one_job] Spawning evaluator for route={route_id} on port={port}, tm_port={tm_port}\n"
+        f"[run_one_job] Spawning evaluator for route={route_id} on port={port}, tm_port={tm_port}, gpu={gpu_id}\n"
         f"    agent_file: {cfg['agent_file']}\n"
         f"    agent_config(checkpoint): {cfg['checkpoint']}\n"
         f"    result_file: {result_file}\n"
@@ -108,6 +113,9 @@ def worker_func(args):
     # Acquire ports
     port, tm_port = port_queue.get()
 
+    # GPU for this worker (set by init_worker via CUDA_VISIBLE_DEVICES); pass to evaluator for CARLA
+    gpu_id = os.environ.get("CUDA_VISIBLE_DEVICES", "0")
+
     proc_name = multiprocessing.current_process().name
     cfg = job["cfg"]
     checkpoint_path = cfg["checkpoint"]
@@ -120,13 +128,13 @@ def worker_func(args):
         while job["tries"] > 0:
             print(
                 f"[{proc_name}] Starting job | route={route_id} | seed={seed} | "
-                f"port={port} | tm_port={tm_port}\n"
+                f"port={port} | tm_port={tm_port} | gpu={gpu_id}\n"
                 f"    checkpoint: {checkpoint_path}\n"
                 f"    result_file: {result_file}",
                 flush=True,
             )
 
-            retcode = run_one_job(job, port, tm_port)
+            retcode = run_one_job(job, port, tm_port, gpu_id)
 
             print(
                 f"[{proc_name}] Finished job | route={route_id} | seed={seed} | "
@@ -158,16 +166,26 @@ def worker_func(args):
 # ============================================================  
 # MAIN LOOP
 # ============================================================  
-def run_all_jobs(configs):
-    # Configuration
-    NUM_WORKERS = 2  # Adjust based on your machine's capabilities
+def run_all_jobs(configs, checkpoint=True, num_gpus=2):
+    # Configuration: one worker per GPU (default: 2 GPUs)
+    NUM_GPUS = max(1, int(num_gpus))
+    NUM_WORKERS = NUM_GPUS
+    GPU_IDS = list(range(NUM_GPUS))  # e.g. [0,1] when NUM_GPUS=2
+
+    def init_worker(gpu_counter, gpu_lock, gpu_ids):
+        with gpu_lock:
+            idx = gpu_counter.value % len(gpu_ids)
+            gpu_counter.value += 1
+        os.environ["CUDA_VISIBLE_DEVICES"] = str(gpu_ids[idx])
 
     # Port pools
     carla_world_ports = list(range(10000, 20000, 50))
     carla_tm_ports = list(range(30000, 40000, 50))
-    
-    # Create a manager for the queue
+
+    # Create a manager for the queue and GPU assignment
     manager = multiprocessing.Manager()
+    gpu_counter = manager.Value("i", 0)
+    gpu_lock = manager.Lock()
     port_queue = manager.Queue()
     
     # Fill the queue with port pairs
@@ -189,7 +207,7 @@ def run_all_jobs(configs):
             for sub in ["run", "res", "out", "err", "viz"]:
                 os.makedirs(os.path.join(base_dir, sub), exist_ok=True)
 
-            # Build job list
+            # Build job list (skip already-completed when checkpoint=True)
             for route in routes:
                 route_id = route.split("_")[-1].replace(".xml", "").zfill(3)
                 job = {
@@ -203,11 +221,28 @@ def run_all_jobs(configs):
                     "err_file": os.path.join(base_dir, "err", f"{route_id}_err.log"),
                     "tries": cfg["tries"]
                 }
+                if checkpoint and job_finished_successfully(job):
+                    continue  # skip already-completed route
                 job_queue.append((job, port_queue))
 
-    # Run jobs in parallel
-    print(f"Starting {len(job_queue)} jobs with {NUM_WORKERS} workers...")
-    with multiprocessing.Pool(processes=NUM_WORKERS) as pool:
+    total_routes = sum(
+        len([x for x in os.listdir(c["route_path"]) if x.endswith(".xml")]) * len(c["seeds"])
+        for c in configs
+    )
+    skipped = total_routes - len(job_queue)
+    if skipped > 0:
+        print(f"Checkpoint: skipping {skipped} already-completed route(s). {len(job_queue)} remaining.")
+    if len(job_queue) == 0:
+        print("Nothing to do — all routes already completed.")
+        return
+
+    # Run jobs in parallel (one worker per GPU)
+    print(f"Starting {len(job_queue)} jobs with {NUM_WORKERS} workers (GPUs {GPU_IDS})...")
+    with multiprocessing.Pool(
+        processes=NUM_WORKERS,
+        initializer=init_worker,
+        initargs=(gpu_counter, gpu_lock, GPU_IDS),
+    ) as pool:
         for result in tqdm(pool.imap_unordered(worker_func, job_queue), total=len(job_queue)):
             print(result)
 
@@ -215,21 +250,36 @@ def run_all_jobs(configs):
 # ============================================================
 # CONFIGURATION
 # ============================================================
+bench2drive_route_path = "/home/aryamanr/simlingo_tome/leaderboard/data/bench2drive_split"
+mcity_route_path = "/home/aryamanr/simlingo_tome/leaderboard/data/mcity_split"
 configs = [
     {
         "agent": "simlingo",
-        "checkpoint": "/home/mcity/simlingo/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt",
+        "checkpoint": "/scratch/mcity_project_root/mcity_project/aryamanr/simlingo_checkpoints/simlingo/checkpoints/epoch=013.ckpt/pytorch_model.pt",
         "benchmark": "bench2drive",
-        "route_path": "/home/mcity/simlingo/leaderboard/data/bench2drive_split",
-        "seeds": [1], # can use multiple seeds like [1,2,3]
+        "route_path": mcity_route_path,
+        "seeds": [1],
         "tries": 2,
-        "out_root": "/home/mcity/simlingo/eval_results/Bench2Drive",
-        "carla_root": "/home/mcity/software/carla0915",
-        "repo_root": "/home/mcity/simlingo",
-        "agent_file": "/home/mcity/simlingo/team_code/agent_simlingo.py",
+        "out_root": "/home/aryamanr/simlingo_tome/eval_results/MCity",
+        "carla_root": "/scratch/mcity_project_root/mcity_project/aryamanr/carla",
+        "repo_root": "/home/aryamanr/simlingo_tome",
+        "agent_file": "/home/aryamanr/simlingo_tome/team_code/agent_simlingo.py",
     }
 ]
 
 
 if __name__ == "__main__":
-    run_all_jobs(configs)
+    parser = argparse.ArgumentParser(description="Run Bench2Drive eval locally (multi-GPU). Checkpoint by default.")
+    parser.add_argument(
+        "--no-checkpoint",
+        action="store_true",
+        help="Run all routes from scratch (do not skip already-completed).",
+    )
+    parser.add_argument(
+        "--num-gpus",
+        type=int,
+        default=4,
+        help="Number of GPUs/workers to use (default: 4).",
+    )
+    args = parser.parse_args()
+    run_all_jobs(configs, checkpoint=not args.no_checkpoint, num_gpus=args.num_gpus)

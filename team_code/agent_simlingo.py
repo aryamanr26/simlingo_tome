@@ -33,8 +33,8 @@ from scipy.optimize import fsolve
 from transformers import AutoConfig, AutoProcessor
 
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))  # go up to simlingo/
-from tome.patch.huggingface import apply_tome
-from tome.vis import make_visualization
+# from tome.patch.huggingface import apply_tome
+# from tome.vis import make_visualization
 from torchvision import transforms
 
 import scenario_logger
@@ -184,7 +184,7 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
             break
 
         print("Checking ToMe patch applied to InternVL vision encoder...")
-        apply_tome(vision_model, r = 25, trace_source=True, prop_attn=True)
+        # apply_tome(vision_model, r = 25, trace_source=True, prop_attn=True)
 
         # import pretrained.InternVL2_1B.modeling_intern_vit as intern
 
@@ -743,7 +743,7 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
         # prepare velocity input
         gt_velocity = tick_data['speed']
 
-        if DEBUG and self.step%5 == 0:
+        if DEBUG and self.step%50 == 0:
             tvec = None
             rvec = None
 
@@ -792,14 +792,14 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
                 ]
                 transform_vis  = transforms.Compose(transform_list)
                 image_copy = transform_vis(image.copy())
-                vision_model = self.model.vision_model.image_encoder.model.vision_model
-                source = vision_model._tome_info.get("source")
-                tome_image = make_visualization(image_copy, source[1:,:, :], patch_size=16, class_token=True)
+                # vision_model = self.model.vision_model.image_encoder.model.vision_model
+                # source = vision_model._tome_info.get("source")
+                # tome_image = make_visualization(image_copy, source[1:,:, :], patch_size=16, class_token=True)
 
                 restore = transforms.Resize((512, 1024), interpolation=transforms.InterpolationMode.BICUBIC)
                 image_copy = restore(image_copy)
-                tome_image = restore(tome_image)
-                tome_image.save(f"{self.save_path_img}/{self.step}_tome.png")
+                # tome_image = restore(tome_image)
+                # tome_image.save(f"{self.save_path_img}/{self.step}_tome.png")
                 image_copy.save(f"{self.save_path_img}/{self.step}_orig.png")
             # finished token merging visualization
 
@@ -940,7 +940,8 @@ class LingoAgent(autonomous_agent.AutonomousAgent):
 
         del self.model
         del self.config
-        if self.cfg.data_module.encoder == 'llavanext':
+        encoder = OmegaConf.select(self.cfg, "data_module.encoder", default=None)
+        if encoder == 'llavanext':
             del self.processor
 
 

@@ -4,6 +4,8 @@ simulation environment. The class provides functionalities to create a smooth an
 compute distances to traffic lights and stop signs, handle lane changes, and identify leading and trailing vehicles.
 """
 
+import os
+
 import numpy as np
 import carla
 from scipy.interpolate import interp1d
@@ -739,6 +741,17 @@ class PrivilegedRoutePlanner(object):
 
     # Load speed limit data from file
     file_name_speed_limits = f"team_code/speed_limits/{map_name}_speed_limits.npy"
+    if not os.path.exists(file_name_speed_limits):
+      # Custom maps (e.g. Mcity) may not have precomputed speed-limit caches yet.
+      # Fall back to a conservative constant speed so data collection can continue.
+      default_speed_limit_ms = 50.0 / 3.6
+      self.speed_limits = np.full(self.route_points.shape[0], default_speed_limit_ms, dtype=float)
+      print(
+          f"WARNING: Missing speed-limit cache '{file_name_speed_limits}'. "
+          f"Using default {default_speed_limit_ms:.2f} m/s for all route points."
+      )
+      return
+
     file_content = np.load(file_name_speed_limits, allow_pickle=True)
     map_data = file_content.item()
 

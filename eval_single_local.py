@@ -178,15 +178,15 @@ def run_all_jobs_single(configs):
 configs = [
     {
         "agent": "simlingo",
-        "checkpoint": "/home/mcity/simlingo_tome/simlingo_checkpoints/simlingo/checkpoints/epoch_013_ckpt/pytorch_model.pt",
+        "checkpoint": "/scratch/mcity_project_root/mcity_project/aryamanr/simlingo_checkpoints/simlingo/checkpoints/epoch=013.ckpt/pytorch_model.pt",
         "benchmark": "bench2drive",
-        "route_path": "/home/mcity/simlingo_tome/leaderboard/data/bench2drive_split",
+        "route_path": "/home/aryamanr/simlingo_tome/leaderboard/data/bench2drive_split",
         "seeds": [1],
         "tries": 1,
-        "out_root": "/home/mcity/simlingo_tome//eval_results/Bench2Drive",
-        "carla_root": "/home/mcity/software/carla0915",
-        "repo_root": "/home/mcity/simlingo_tome",
-        "agent_file": "/home/mcity/simlingo_tome/team_code/agent_simlingo.py",
+        "out_root": "/home/aryamanr/simlingo_tome/eval_results/Bench2Drive",
+        "carla_root": "/scratch/mcity_project_root/mcity_project/aryamanr/carla",
+        "repo_root": "/home/aryamanr/simlingo_tome",
+        "agent_file": "/home/aryamanr/simlingo_tome/team_code/agent_simlingo.py",
     }
 ]
 
