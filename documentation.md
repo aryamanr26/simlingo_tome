@@ -140,7 +140,15 @@ Use **one** Slurm allocation, then **three interactive shells** on **that comput
    ```
    Leave it running. Optionally confirm: `python -c "import carla; c=carla.Client('localhost',2000); print(c.get_world().get_map().name)"` should show the Mcity map.
 
-4. **Shell 3 — smoke test** — third SSH (or a new pane) to the **same** node, then:
+4. **BEV map `.h5` (Mcity / any custom map, once per map):** `team_code/data_agent.py` opens a precomputed bird’s-eye raster at `team_code/birds_eye_view/maps_2ppm_cv/<MapName>.h5`, where `<MapName>` is the last segment of `world.get_map().name` (for Mcity: `McityMap_Main.h5`). If that file is missing, the agent crashes with `FileNotFoundError`. After Mcity is loaded, generate it while the world is active:
+   ```bash
+   cd /path/to/simlingo_tome
+   source scripts/common_env.sh
+   python scripts/generate_bev_h5_current_world.py --port 2000
+   ```
+   This can take several minutes on large maps. Default `--pixels-per-meter 2.0` matches `pixels_per_meter_collection` in `team_code/config.py`.
+
+5. **Shell 3 — smoke test** — third SSH (or a new pane) to the **same** node, then:
    ```bash
    cd /path/to/simlingo_tome
    source scripts/common_env.sh

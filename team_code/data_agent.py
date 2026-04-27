@@ -1083,7 +1083,33 @@ class DataAgent(AutoPilot):
             same_direction_as_ego = False
             trigger = get_trafficlight_trigger_location(stop_sign)
             stop_sign_wp = self.world_map.get_waypoint(trigger, project_to_road=False, lane_type=carla.libcarla.LaneType.Any)
-            
+            if stop_sign_wp is None:
+                stop_sign_wp = self.world_map.get_waypoint(trigger, project_to_road=True, lane_type=carla.libcarla.LaneType.Any)
+            if stop_sign_wp is None:
+                stop_sign_wp = self.world_map.get_waypoint(
+                    stop_sign.get_location(), project_to_road=True, lane_type=carla.libcarla.LaneType.Any
+                )
+
+            if stop_sign_wp is None:
+                # Custom maps (e.g. Mcity): stop trigger not on OpenDRIVE — still log box geometry, skip lane attributes
+                result = {
+                    'class': 'stop_sign_vqa',
+                    'extent': stop_sign_extent,
+                    'position': [relative_pos[0], relative_pos[1], relative_pos[2]],
+                    'road_id': -1,
+                    'lane_id': -1,
+                    'junction_id': -1,
+                    'yaw': relative_yaw,
+                    'num_points': int(num_in_bbox_points),
+                    'distance': distance,
+                    'same_road_as_ego': False,
+                    'same_direction_as_ego': False,
+                    'affects_ego': False,
+                    'lane_relative_to_ego': None,
+                }
+                results.append(result)
+                continue
+
             if stop_sign_wp.road_id == ego_wp.road_id:
                 same_road_as_ego = True
 

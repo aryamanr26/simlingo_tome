@@ -16,6 +16,9 @@
 #
 # Optional env: SMOKE_ROUTE, SMOKE_SAVE_ROOT, SMOKE_CARLA_PORT, SMOKE_TM_PORT,
 #               SMOKE_TOWN, SMOKE_CHECKPOINT, SMOKE_TM_SEED, SMOKE_TIMEOUT
+#   SMOKE_AUTO_BEV_H5=1 (default) — if BEV .h5 for TOWN is missing, run
+#   scripts/generate_bev_h5_current_world.py first (requires CARLA + map already loaded).
+#   SMOKE_AUTO_BEV_H5=0 — fail fast with instructions instead of generating.
 #
 set -euo pipefail
 
@@ -65,6 +68,29 @@ fi
 
 mkdir -p "$(dirname "${SMOKE_CHECKPOINT}")"
 mkdir -p "${SAVE_PATH}"
+
+# DataAgent / chauffeurnet need: team_code/birds_eye_view/maps_2ppm_cv/<MapBasename>.h5
+# MapBasename = last path segment of TOWN (McityMap/McityMap_Main -> McityMap_Main.h5).
+TOWN_BASENAME="${SMOKE_TOWN##*/}"
+BEV_H5="${REPO_ROOT}/team_code/birds_eye_view/maps_2ppm_cv/${TOWN_BASENAME}.h5"
+if [[ ! -f "${BEV_H5}" ]]; then
+  if [[ "${SMOKE_AUTO_BEV_H5:-1}" == "1" ]]; then
+    echo "Missing BEV map cache: ${BEV_H5}"
+    echo "  Generating from the current CARLA world (port ${SMOKE_CARLA_PORT}; map must already be loaded)..."
+    echo "  This can take several minutes on a large map."
+    python -u "${REPO_ROOT}/scripts/generate_bev_h5_current_world.py" \
+      --host localhost \
+      --port "${SMOKE_CARLA_PORT}" \
+      --pixels-per-meter 2.0
+  else
+    echo "ERROR: Missing BEV file required by data_agent: ${BEV_H5}" >&2
+    echo "  With CARLA and the target map running, either:" >&2
+    echo "    SMOKE_AUTO_BEV_H5=1 bash $0" >&2
+    echo "  or:" >&2
+    echo "    python ${REPO_ROOT}/scripts/generate_bev_h5_current_world.py --port ${SMOKE_CARLA_PORT}" >&2
+    exit 1
+  fi
+fi
 
 echo "=== Datagen smoke test (interactive desktop, not sbatch) ==="
 echo "  Route:       ${SMOKE_ROUTE}"
