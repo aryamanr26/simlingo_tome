@@ -19,7 +19,15 @@ The upstream project is described in the root [README.md](README.md). This docum
 | **`eval_single_local.py`**, **`eval_multi_local.py`** | **Local** drivers that spawn `Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py` per route XML, with configurable `route_path`, checkpoint, and output dirs. |
 | **`scripts/`** | Environment helper, CARLA vs Mcity launchers, route densification for Mcity, spectator helpers. |
 
-**Data and checkpoints are not bundled.** You point configs at your own CARLA install, Hugging Face checkpoint, and optional dataset under `database/` (see upstream README).
+**Data and checkpoints are not bundled in git.** The Mcity dataset package, pretrained weights, database snapshots, and evaluation artifacts are available on Hugging Face: [aryamanr26/simlingo-mcity](https://huggingface.co/datasets/aryamanr26/simlingo-mcity).
+
+| Dataset folder | Contents |
+|----------------|----------|
+| **`data/`** | Main project data directory containing processed inputs, generated artifacts, and dataset files used by the SimLingo/Mcity experiments. |
+| **`database/`** | Active database files used by the project for structured metadata, run information, and experiment state. |
+| **`database_backup_20260417_144248/`** | Timestamped database backup from April 17, 2026, preserved for recovery and reproducibility. |
+| **`eval_results/`** | Evaluation outputs from model runs, including metrics, visualizations, logs, and per-scenario result artifacts. |
+| **`pretrained/`** | Pretrained model checkpoints or weights used to initialize models before training, fine-tuning, or evaluation. |
 
 ---
 
